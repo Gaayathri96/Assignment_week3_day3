@@ -1,0 +1,28 @@
+﻿Student_ID,Name,Email,Phone,Course,Fee_Paid,City,Enrolled_Date,Email_Valid,Phone_Valid,Duplicate,Record_Status
+STU1001,Manoj K,invalid_email,9876543210,Python,TRUE,Chennai,2025-05-23,FALSE,TRUE,FALSE,Rejected
+STU1002,Priya S,priya.s@yahoo.com,,Machine Learning,FALSE,Coimbatore,2025-05-06,TRUE,FALSE,FALSE,Valid
+STU1003,Ravi Kumar,invalid_email,9123456789,Python,TRUE,Madurai,2025-02-19,FALSE,TRUE,FALSE,Rejected
+STU1005,Karthik,invalid_email,,Python,TRUE,,2025-02-08,FALSE,FALSE,FALSE,Rejected
+STU1007,Suresh T,invalid_email,7654321098,Python,FALSE,Trichy,2025-01-14,FALSE,TRUE,FALSE,Rejected
+STU1009,Rajesh Kk,invalid_email,8877665544,Python,TRUE,Coimbatore,2025-05-15,FALSE,TRUE,FALSE,Rejected
+STU1012,Meena D,invalid_email,,Machine Learning,TRUE,Salem,2025-02-21,FALSE,FALSE,FALSE,Rejected
+STU1014,Lakshmi,invalid_email,8811223344,Data Science,TRUE,Chennai,2025-03-07,FALSE,TRUE,FALSE,Rejected
+STU1016,Pooja N,poojan@gmail.com,9090909090,Python,FALSE,,2025-02-16,TRUE,TRUE,FALSE,Valid
+STU1017,Dinesh R,invalid_email,8080808080,Data Science,TRUE,Madurai,2025-02-23,FALSE,TRUE,FALSE,Rejected
+STU1018,Saranya,saranya22@gmail.com,,Python,TRUE,Chennai,2025-02-11,TRUE,FALSE,FALSE,Valid
+STU1019,Bala K,invalid_email,7070707070,Machine Learning,FALSE,Salem,2025-06-12,FALSE,TRUE,FALSE,Rejected
+STU1022,Geetha,invalid_email,9393939393,Data Science,FALSE,Coimbatore,2025-05-08,FALSE,TRUE,FALSE,Rejected
+STU1025,Senthil K,invalid_email,,Python,FALSE,Trichy,2025-05-15,FALSE,FALSE,FALSE,Rejected
+STU1027,Ramesh M,invalid_email,7878787878,Python,TRUE,Chennai,2025-03-01,FALSE,TRUE,FALSE,Rejected
+STU1029,Gopal V,invalid_email,9010101010,Python,TRUE,Coimbatore,2025-01-12,FALSE,TRUE,FALSE,Rejected
+STU1030,Thenmozhi,thenmozhi@gmail.com,8121212121,Machine Learning,TRUE,,2025-04-13,TRUE,TRUE,FALSE,Valid
+STU1032,Swetha L,invalid_email,,Data Science,TRUE,Chennai,2025-05-26,FALSE,FALSE,FALSE,Rejected
+STU1035,Karthi P,invalid_email,7565656565,Python,TRUE,Coimbatore,2025-02-14,FALSE,TRUE,FALSE,Rejected
+STU1037,Venkat R,invalid_email,8787878787,Python,FALSE,Trichy,2025-02-12,FALSE,TRUE,FALSE,Rejected
+STU1038,Indira K,indirak@gmail.com,,Machine Learning,TRUE,Chennai,2025-06-01,TRUE,FALSE,FALSE,Valid
+STU1040,Dharani S,invalid_email,7909090909,Data Science,FALSE,,2025-04-19,FALSE,TRUE,FALSE,Rejected
+STU1042,Padma V,invalid_email,9121212121,Python,TRUE,Coimbatore,2025-03-22,FALSE,TRUE,FALSE,Rejected
+STU1044,Rekha N,rekhan@yahoo.com,,Python,TRUE,Chennai,2025-02-05,TRUE,FALSE,FALSE,Valid
+STU1045,Selvam K,invalid_email,8343434343,Machine Learning,TRUE,Salem,2025-02-28,FALSE,TRUE,FALSE,Rejected
+STU1047,Ganesh P,invalid_email,7565656565,Python,TRUE,Chennai,2025-06-27,FALSE,TRUE,FALSE,Rejected
+STU1049,Suresh B,invalid_email,,Python,FALSE,Madurai,2025-04-20,FALSE,FALSE,FALSE,Rejected
